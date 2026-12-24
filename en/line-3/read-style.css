@@ -1,6 +1,6 @@
 body {
 	font-family: 'Expert2new', 'Expengsymbols', 'Comic Sans MS', sans-serif;
-	background-image: url(../../images2/fonline3light.webp);
+	background-image: url(../../images2/fonline3lightXmas.webp);
 	background-size: cover;
 	background-position: center;
 	background-attachment: scroll;
@@ -458,6 +458,19 @@ body::before {
         }
 
        
+
+       .xmas-garland {
+		   position: absolute;
+		   top: 80px;
+		   left: 30px;
+		   width: 200px;
+		   height: 780px;
+		   background-image: url(../../images2/XmasGarland.webp);
+		   z-index: 100;
+		   pointer-events: none;
+		   background-size: contain;
+		   background-position: bottom;
+	   }
 
         .content-area {
             flex: 1;
@@ -1312,6 +1325,52 @@ pattern-button:hover {
 		background-repeat: no-repeat;
 	}
 	
+
+.xmas-ol-l-b {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	width: 290px;
+	height: 200px;
+	background-image: url(../../images2/Xmas-OL-L-B.webp);
+	z-index: 100;
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: bottom;
+}
+
+.xmas-ol-r-b {
+	position: fixed;
+	bottom: 0;
+	right: 0;
+	width: 290px;
+	height: 200px;
+	background-image: url(../../images2/Xmas-OL-R-B.webp);
+	z-index: 100;
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: bottom;
+}
+
+.xmas-ol-l-b,
+.xmas-ol-r-b {
+  transition: transform 0.15s ease-out, opacity 0.15s ease-out;
+  transform-origin: bottom;
+}
+
+
+.xmas-ol-r-t {
+	position: fixed;
+	top: 110px;
+	right: 6px;
+	width: 160px;
+	height: 160px;
+	background-image: url(../../images2/Xmas-OL-R-T.webp);
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: bottom;
+	pointer-events: none;
+}
 
 .dark-overlay {
 	display: none;
