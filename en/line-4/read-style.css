@@ -1326,6 +1326,7 @@ pattern-button:hover {
 	background-size: contain;
 	background-repeat: no-repeat;
 	background-position: bottom;
+	pointer-events: none;
 }
 
 .xmas-ol-r-b {
@@ -1339,6 +1340,7 @@ pattern-button:hover {
 	background-size: contain;
 	background-repeat: no-repeat;
 	background-position: bottom;
+	pointer-events: none;
 }
 
 .xmas-ol-l-b,
